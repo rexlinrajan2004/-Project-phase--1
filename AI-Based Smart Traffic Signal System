@@ -1,0 +1,16 @@
+AI-Based Smart Traffic Signal System
+1. Project Overview
+Description:
+This project implements an AI-driven traffic signal control system using Deep Reinforcement Learning (DDQN + PER). The system dynamically optimizes traffic signal timings at intersections to reduce congestion, improve road safety, and promote sustainability.
+
+Key Features:
+
+Real-time adaptive traffic signal control
+
+Vehicle counting and lane density estimation
+
+Reward-based optimization using DDQN + PER
+
+CO₂ emission estimation for environmental impact
+
+Scalable for multi-intersection smart city applications
